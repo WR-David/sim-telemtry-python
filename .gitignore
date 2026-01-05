@@ -1,0 +1,8 @@
+# .gitignore
+__pycache__/
+venv/
+.env
+*.ibt
+*.exe
+.DS_Store
+.vscode/
